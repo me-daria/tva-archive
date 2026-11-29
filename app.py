@@ -4,7 +4,7 @@ import storage
 import logic
 
 app = Flask(__name__)
-CORS(app, origins=["https://tva-archive.pp.ua"])
+CORS(app, origins=["https://tva-archive.pp.ua", "https://me-daria.github.io"])
 storage.init()
 
 
